@@ -1,15 +1,15 @@
 <h1 align="center">Hi 👋, I'm A2-DEP2528-PoliPD</h1>
-<h3 align="center">A Electronic Engineering Communication of PoliPD</h3>
+<h3 align="center">An Electronic Engineering (Communication) student at PoliPD</h3>
 
 - I’m currently working on [FYP-JKE-POLIPD](https://sites.google.com/view/ppd-students-project/students-project-2024-edition/dee40202)
 
 - 🌱 I’m currently learning **Optical & Networked Communications, RF, Microwave & Wireless Communications, Embedded IoT & Edge Vision Systems AND Electronic Design, Diagnostics & Field Systems**
 
-- I’m currently studying on [DEP-PoliPD](https://padlet.com/06dep25f1025/dep-polipd-s026l5fd80hfkonl4s7w)
+- I’m currently studying in [DEP-PoliPD](https://padlet.com/06dep25f1025/dep-polipd-s026l5fd80hfkonl4s7w)
 
-- 👨‍💻 All of my projects are available at [https://padlet.com/06dep25f1025/dep-polipd-s026l5fd80hfkonl4s7w](https://padlet.com/06dep25f1025/dep-polipd-s026l5fd80hfkonl4s7w)
+- 👨‍💻 All of my projects are available on [my PoliPD Padlet](https://padlet.com/06dep25f1025/dep-polipd-s026l5fd80hfkonl4s7w)
 
-- 💬 Ask me about **Electronic Engineering Communication**
+- 💬 Ask me about **Electronic Engineering (Communication)**
 
 - 📫 How to reach me **06dep25f1025@student.polipd.edu.my**
 
